@@ -16,3 +16,8 @@ it works" is not a metric.
   money actually moves.
 
 Based in New York. Allez les bleus.
+
+![Contribution snake](https://raw.githubusercontent.com/pierretamisier/pierretamisier/output/github-contribution-grid-snake.svg)
+
+![Pierre's GitHub stats](https://github-readme-stats.vercel.app/api?username=pierretamisier&show_icons=true&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pierretamisier&layout=compact&hide_border=true)
